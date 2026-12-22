@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Simón Esconjaureguy, desarrollador web</title>
+  <meta name="description" content="Portfolio de Simón Esconjaureguy, desarrollador web de Olavarría, Buenos Aires. Trabaja con React, NestJS y PostgreSQL.">
+  <meta name="theme-color" content="#fbfbfb">
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip" href="#sobre-mi">Saltar al contenido</a>
+
+  <!-- Flecha que usan los enlaces de texto -->
+  <svg class="simbolos" aria-hidden="true">
+    <symbol id="flecha" viewBox="0 0 12 12"><path d="M2 10 10 2M3.5 2H10v6.5" fill="none" stroke="currentColor" stroke-width="1.4"/></symbol>
+  </svg>
+
+  <main>
+    <div class="columna">
+
+      <div class="idiomas" role="group" aria-label="Idioma" hidden>
+        <button type="button" data-idioma="es" aria-pressed="true" aria-label="Español" lang="es">ES</button>
+        <button type="button" data-idioma="en" aria-pressed="false" aria-label="English" lang="en">EN</button>
+      </div>
+
+      <header class="inicio" id="sobre-mi" data-seccion>
+        <img class="retrato" src="img/foto.webp" alt="Retrato de Simón Esconjaureguy" width="696" height="696">
+        <div>
+          <h1>Hola, soy Simón.<br>Desarrollador Web.</h1>
+          <p>Olavarría, Buenos Aires, Argentina</p>
+          <a class="enlace" href="#contacto">Contactame <svg aria-hidden="true"><use href="#flecha"/></svg></a>
+        </div>
+      </header>
+
+      <section class="sobre" aria-labelledby="t-sobre">
+        <div class="sobre-texto">
+          <h2 id="t-sobre">Sobre mí</h2>
+          <p>Analista de Sistemas. Principalmente me gusta diseñar, soy creativo y siempre busco la forma más eficiente de solucionar un problema.</p>
+          <p>Tengo experiencia trabajando en grupo en el proyecto GEMA, un sistema de gestión de equipos médicos para un hospital de Olavarría. Mi rol principal fue el de frontend designer / developer.</p>
+          <p>Actualmente desarrollo DLS Hub, un sistema para administrar un proveedor de internet.</p>
+        </div>
+
+        <aside class="trayectoria" aria-labelledby="t-tray">
+          <h3 id="t-tray">Trayectoria</h3>
+          <ul>
+            <li>
+              <strong>Desarrollo frontend</strong>
+              <span>Sistema GEMA</span>
+              <span class="fechas">2023 <i></i> 2025</span>
+            </li>
+            <li>
+              <strong>Analista de Sistemas</strong>
+              <span>ISFT N°&nbsp;130</span>
+              <span class="fechas">2023 <i></i> 2026</span>
+            </li>
+          </ul>
+        </aside>
+      </section>
+
+      <section class="portfolio" id="portfolio" data-seccion aria-labelledby="t-port">
+        <h2 id="t-port">Portfolio</h2>
+        <p>Mis proyectos</p>
+
+        <article class="tarjeta">
+          <div class="galeria" role="group" aria-label="Capturas de DLS Hub">
+            <div class="marco">
+              <ul class="tira">
+                <li><a href="img/dls-hub-dashboard.webp"><img src="img/dls-hub-dashboard.webp" width="1920" height="1080" alt="Dashboard de DLS Hub con clientes activos, deuda vencida y un gráfico de lo generado y lo cobrado por mes" data-titulo="Dashboard"></a></li>
+                <li><a href="img/dls-hub-clientes.webp"><img src="img/dls-hub-clientes.webp" width="1920" height="1080" loading="lazy" alt="Listado de clientes de DLS Hub con plan, estado, router y deuda" data-titulo="Clientes"></a></li>
+                <li><a href="img/dls-hub-ficha.webp"><img src="img/dls-hub-ficha.webp" width="1920" height="1080" loading="lazy" alt="Ficha de un cliente de DLS Hub con sus pagos por período" data-titulo="Ficha de cliente"></a></li>
+              </ul>
+              <button type="button" class="ampliar" data-ampliar hidden aria-label="Ampliar captura de DLS Hub"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M7.500 1.500h3v3M10.500 1.500 7 5M4.500 10.500h-3v-3M1.500 10.500 5 7"/></svg></button>
+            </div>
+          </div>
+          <div class="tarjeta-pie">
+            <div>
+              <div class="tarjeta-titulo">
+                <h3>DLS Hub</h3>
+                <span class="estado"><svg viewBox="0 0 12 12" aria-hidden="true"><circle cx="6" cy="6" r="4.200"/><path d="M6 3.600V6l1.600 1.200"/></svg>En proceso</span>
+              </div>
+              <p class="rol">Proyecto individual</p>
+              <p>Sistema para administrar un proveedor de internet: clientes, planes, facturación, cobros y caja. Corta y reconecta el servicio en los routers MikroTik, y reúne los reclamos y los chats de WhatsApp.</p>
+            </div>
+            <p class="tecno">React, NestJS, Prisma, PostgreSQL, Docker</p>
+          </div>
+        </article>
+
+        <article class="tarjeta">
+          <div class="galeria" role="group" aria-label="Capturas de DLS Internet">
+            <div class="marco">
+              <ul class="tira">
+                <li><a href="img/dls-internet.webp"><img src="img/dls-internet.webp" width="1920" height="1080" loading="lazy" alt="Portada del sitio de DLS Internet, fibra óptica en Olavarría y la zona" data-titulo="Portada"></a></li>
+                <li><a href="img/dls-internet-panel.webp"><img src="img/dls-internet-panel.webp" width="1920" height="1080" loading="lazy" alt="Panel de administración de DLS Internet con un plan abierto para editar sus megas, precio y beneficios" data-titulo="Panel de administración"></a></li>
+              </ul>
+              <button type="button" class="ampliar" data-ampliar hidden aria-label="Ampliar captura de DLS Internet"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M7.500 1.500h3v3M10.500 1.500 7 5M4.500 10.500h-3v-3M1.500 10.500 5 7"/></svg></button>
+            </div>
+          </div>
+          <div class="tarjeta-pie">
+            <div>
+              <div class="tarjeta-titulo">
+                <h3>DLS Internet</h3>
+                <span class="estado"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="m2.500 6.300 2.500 2.500 4.500-5.300"/></svg>Finalizado</span>
+              </div>
+              <p class="rol">Proyecto individual</p>
+              <p>Sitio web de la empresa, con los planes, la cobertura y las preguntas frecuentes. El contenido se edita desde un panel de administración.</p>
+            </div>
+            <p class="tecno">Astro, Supabase, Tailwind CSS, Cloudflare Workers</p>
+            <a class="enlace boton" href="https://dlsinternet.org" target="_blank" rel="noopener">Ver sitio web <svg aria-hidden="true"><use href="#flecha"/></svg></a>
+          </div>
+        </article>
+
+        <article class="tarjeta">
+          <div class="galeria" role="group" aria-label="Capturas de GEMA">
+            <div class="marco">
+              <ul class="tira">
+                <li><a href="img/gema-equipos.webp"><img src="img/gema-equipos.webp" width="1366" height="768" loading="lazy" alt="Listado de equipos médicos de GEMA con un menú de acciones, un calendario y el valor del parque" data-titulo="Equipos"></a></li>
+                <li><a href="img/gema-ficha.webp"><img src="img/gema-ficha.webp" width="1366" height="768" loading="lazy" alt="Formulario de un equipo en GEMA con tipo, marca, modelo, estado y manuales" data-titulo="Ficha de equipo"></a></li>
+              </ul>
+              <button type="button" class="ampliar" data-ampliar hidden aria-label="Ampliar captura de GEMA"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M7.500 1.500h3v3M10.500 1.500 7 5M4.500 10.500h-3v-3M1.500 10.500 5 7"/></svg></button>
+            </div>
+          </div>
+          <div class="tarjeta-pie">
+            <div>
+              <div class="tarjeta-titulo">
+                <h3>GEMA</h3>
+                <span class="estado"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="m2.500 6.300 2.500 2.500 4.500-5.300"/></svg>Finalizado</span>
+              </div>
+              <p class="rol">Proyecto en grupo, rol frontend</p>
+              <p>Sistema para gestionar equipos médicos, repuestos, órdenes de trabajo y usuarios. Lo hicimos en grupo en las prácticas de la carrera.</p>
+            </div>
+            <p class="tecno">React, TypeScript, Inertia, Laravel, MySQL, Tailwind CSS</p>
+          </div>
+        </article>
+      </section>
+
+      <section class="herramientas" id="herramientas" data-seccion aria-labelledby="t-herr">
+        <h2 id="t-herr">Herramientas</h2>
+        <dl>
+          <div><dt>Frontend</dt><dd>HTML, CSS, JavaScript, TypeScript, React, Astro, Tailwind CSS, Inertia, TanStack Query, React Hook Form, shadcn/ui, Recharts, Vite</dd></div>
+          <div><dt>Backend</dt><dd>Node.js, NestJS, Prisma, Zod, PHP, Laravel</dd></div>
+          <div><dt>Bases de datos</dt><dd>PostgreSQL, MySQL, Supabase</dd></div>
+          <div><dt>Despliegue</dt><dd>Git, GitHub, GitHub Actions, Docker, Cloudflare Workers</dd></div>
+        </dl>
+      </section>
+
+      <section class="contacto" id="contacto" data-seccion aria-labelledby="t-cont">
+        <h2 id="t-cont">Contacto</h2>
+        <p>Me podés escribir a:</p>
+        <a class="correo" href="mailto:simonesconjaureguy57@gmail.com">simonesconjaureguy57@gmail.com</a>
+      </section>
+
+    </div>
+  </main>
+
+  <!-- Íconos de la barra: Lucide (lucide.dev), licencia ISC -->
+  <nav class="dock" aria-label="Secciones y enlaces">
+    <a href="#sobre-mi" aria-label="Sobre mí" data-nombre="Sobre mí">
+      <svg viewBox="-1 -1 26 26" aria-hidden="true"><circle cx="12" cy="8" r="5"/><path d="M20 21a8 8 0 0 0-16 0"/></svg>
+    </a>
+    <a href="#portfolio" aria-label="Portfolio" data-nombre="Portfolio">
+      <svg viewBox="-1 -1 26 26" aria-hidden="true"><rect x="2" y="6" width="20" height="14" rx="2"/><path d="M16 6V4a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2M22 13a18.15 18.15 0 0 1-20 0M12 12h.01"/></svg>
+    </a>
+    <a href="#herramientas" aria-label="Herramientas" data-nombre="Herramientas">
+      <svg viewBox="-1 -1 26 26" aria-hidden="true"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg>
+    </a>
+    <a href="#contacto" aria-label="Contacto" data-nombre="Contacto">
+      <svg viewBox="-1 -1 26 26" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+    </a>
+  </nav>
+  <dialog class="visor" id="visor" aria-label="Captura ampliada">
+    <div class="visor-barra">
+      <p aria-live="polite"></p>
+      <div class="visor-nav">
+        <button type="button" data-paso="-1" aria-label="Captura anterior"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M10.500 6h-9M5 2.500 1.500 6 5 9.500"/></svg></button>
+        <span></span>
+        <button type="button" data-paso="1" aria-label="Captura siguiente"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M1.500 6h9M7 2.500 10.500 6 7 9.500"/></svg></button>
+      </div>
+      <button type="button" data-cerrar aria-label="Cerrar"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="m2.500 2.500 7 7M9.500 2.500l-7 7"/></svg></button>
+    </div>
+    <div class="visor-lienzo"></div>
+  </dialog>
+
+  <script src="idiomas.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
